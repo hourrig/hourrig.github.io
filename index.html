@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HourRig: Don't buy. Just rent.</title>
+  <meta name="description" content="HourRig is a free desktop app that turns your slow laptop into the front end of a powerful cloud machine. Rent a rig by the hour, work in its desktop, stop when you're done.">
+  <meta property="og:title" content="HourRig: Don't buy. Just rent.">
+  <meta property="og:description" content="Rent a powerful machine by the hour and drive it from the laptop you already own. Free, forever.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="HourRig home">
+      <img src="assets/favicon.svg" alt="" width="28" height="28">
+      <span>HourRig</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#uses">What you can run</a>
+      <a href="#providers">Providers</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-small" href="#download">Get HourRig</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Free desktop app · Always free</p>
+      <h1>Don't buy.<br><span class="accent">Just rent.</span></h1>
+      <p class="lede">
+        That job your laptop can't handle doesn't need a new laptop. HourRig rents you a
+        powerful cloud machine by the hour, puts its full desktop in a window on the computer
+        you already own, and hands it back when you're done.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="#download">Download HourRig</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="fine">Runs fine on old and low-spec machines. You only pay your cloud provider for the hours you use.</p>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="device laptop">
+          <div class="device-label">Your laptop</div>
+          <div class="spec">4 GB RAM · 2 cores · no GPU</div>
+        </div>
+        <div class="link-line"><span>VNC</span></div>
+        <div class="device rig">
+          <div class="device-label">Your rig for the hour</div>
+          <div class="spec">32+ cores · 128 GB RAM · GPU</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid-3">
+      <div>
+        <h3>Keep your old machine</h3>
+        <p>The heavy lifting happens in the cloud. Your computer only shows the screen and sends the keystrokes.</p>
+      </div>
+      <div>
+        <h3>Pay by the hour</h3>
+        <p>Start a rig when you need it and stop it when you're done. No hardware sitting idle on your desk.</p>
+      </div>
+      <div>
+        <h3>The app costs nothing</h3>
+        <p>HourRig is free and stays free. You pay your cloud provider directly, at their prices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="section-lede">Pick a project, start renting, do the work, stop renting.</p>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <h3>Connect your cloud account</h3>
+          <p>Sign HourRig in to your own cloud account. Your keys stay on your machine.</p>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <h3>Start renting</h3>
+          <p>Choose a machine size and a project folder. HourRig starts the machine, copies your code over and sets up your tools.</p>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <h3>Work in a real desktop</h3>
+          <p>A full Linux desktop opens in a window over VNC, with a built-in terminal. Build, train, render or run anything.</p>
+        </li>
+        <li>
+          <span class="step-n">4</span>
+          <h3>Stop renting</h3>
+          <p>One click shuts the machine down and releases it, so the meter stops.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="uses" class="section alt">
+    <div class="wrap">
+      <h2>Big jobs from a small machine</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Train and run AI models</h3>
+          <p>Fine-tune models, run local LLMs or batch inference on a GPU you rent for the afternoon.</p>
+        </article>
+        <article class="card">
+          <h3>Build big codebases</h3>
+          <p>Compile, run test suites and start emulators on dozens of cores instead of waiting on two.</p>
+        </article>
+        <article class="card">
+          <h3>Render and encode</h3>
+          <p>Render 3D scenes and encode video on hardware made for it, then download the result.</p>
+        </article>
+        <article class="card">
+          <h3>Crunch data</h3>
+          <p>Load datasets that would never fit in your laptop's memory and process them in minutes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="providers" class="section">
+    <div class="wrap">
+      <h2>Bring your own cloud</h2>
+      <p class="section-lede">HourRig works with the cloud account you choose. Some of the links below are affiliate links; see the note at the bottom.</p>
+      <div class="providers">
+        <a class="provider" href="https://aws.amazon.com/ec2/" rel="sponsored noopener" target="_blank">
+          <span class="p-name">AWS EC2</span>
+          <span class="badge ok">Supported</span>
+          <span class="p-desc">CPU and GPU instances in regions worldwide.</span>
+        </a>
+        <a class="provider" href="https://azure.microsoft.com/products/virtual-machines/" rel="sponsored noopener" target="_blank">
+          <span class="p-name">Azure Virtual Machines</span>
+          <span class="badge soon">Coming soon</span>
+          <span class="p-desc">Windows and Linux VMs, including GPU sizes.</span>
+        </a>
+        <a class="provider" href="https://cloud.google.com/compute" rel="sponsored noopener" target="_blank">
+          <span class="p-name">Google Compute Engine</span>
+          <span class="badge soon">Coming soon</span>
+          <span class="p-desc">General-purpose and accelerator-optimised VMs.</span>
+        </a>
+        <div class="provider provider-more">
+          <span class="p-name">GPU clouds</span>
+          <span class="badge soon">Planned</span>
+          <span class="p-desc">Hourly GPU marketplaces for training and inference.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section alt">
+    <div class="wrap narrow">
+      <h2>Questions</h2>
+      <details>
+        <summary>Is HourRig really free?</summary>
+        <p>Yes. The app is free and will stay free. HourRig earns a commission when you sign up with some providers through links in the app or on this site. That never changes the price you pay.</p>
+      </details>
+      <details>
+        <summary>What do I pay for, then?</summary>
+        <p>Only the cloud machine, billed by your provider at their normal rates for the time it runs. Stop the rig and the charge stops (storage you keep may still cost a little).</p>
+      </details>
+      <details>
+        <summary>What does my computer need?</summary>
+        <p>Very little: a network connection and enough power to show a remote screen. Old laptops and low-spec machines are exactly what HourRig is for.</p>
+      </details>
+      <details>
+        <summary>Where are my cloud keys stored?</summary>
+        <p>On your own computer. HourRig talks to your provider directly; there is no HourRig server in between.</p>
+      </details>
+      <details>
+        <summary>Which platforms does the app run on?</summary>
+        <p>HourRig is a lightweight desktop app built with Tauri, for macOS, Linux and Windows.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="download" class="section cta">
+    <div class="wrap narrow center">
+      <h2>Stop shopping for hardware.</h2>
+      <p class="section-lede">Rent the rig for the hour you need it.</p>
+      <div class="cta-row center">
+        <a class="btn" href="https://github.com/hourrig">Get HourRig on GitHub</a>
+      </div>
+      <p class="fine">Early preview. Builds and release notes are published on GitHub.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="y">2026</span> HourRig · Don't buy. Just rent.</p>
+    <p class="fine">Affiliate note: some provider links are affiliate links. If you sign up through them, HourRig may earn a commission at no extra cost to you. AWS, Azure and Google Cloud are trademarks of their owners; HourRig is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
