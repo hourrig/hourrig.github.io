@@ -66,7 +66,8 @@ p { margin: 0 0 1em; }
 .hero { padding: 88px 0 72px; }
 .eyebrow { color: var(--accent); font-weight: 600; font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; }
 .hero h1 { font-size: clamp(2.8rem, 8vw, 5.2rem); letter-spacing: -.03em; margin-bottom: .3em; }
-.lede { font-size: 1.2rem; color: #c9cfd9; max-width: 640px; }
+.mission { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 650; margin: -.2em 0 .8em; }
+.lede {font-size: 1.2rem; color: #c9cfd9; max-width: 640px; }
 
 .hero-visual {
   margin-top: 56px;
